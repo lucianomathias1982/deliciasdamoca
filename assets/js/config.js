@@ -88,10 +88,10 @@ window.CONFIG = {
     // Calendário do Advento, ligado ao calendário católico (dia → sabor e festa)
     advento: {
       id: "advento", nome: "Calendário do Advento", qtd: "24 saquinhos numerados", preco: 219,
-      reserva: { leva: "Primeira leva de 25 calendários", texto: "Reserve com sinal de 50% via Pix. Entrega entre 25 e 30 de novembro." },
+      reserva: { leva: "Primeira leva de 25 calendários", texto: "Reserve com sinal de 50% via Pix. Entrega em até 2 dias após o pedido." },
       descricao: "Um biscoito por dia, de 1º a 24 de dezembro, com um roteiro católico para viver o Advento em família: cada dia traz um tema, uma reflexão, uma ação e o biscoito que abre a janela do dia. São Nicolau no dia 6, a Imaculada Conceição no dia 8, Santa Luzia no dia 13 e as Antífonas do Ó de 17 a 23. A meia-lua, a lua aos pés de Maria, só aparece no dia 8.",
-      encomendasAte: "2026-11-20",
-      entrega: "entre 25 e 30 de novembro",
+      encomendasAte: "2026-12-05",
+      entrega: "em até 2 dias após o pedido; os dias que já passaram podem ser abertos juntos",
       img: "assets/img/natal/principal.jpg", emoji: "📅",
       // foto específica do dia (a meia-lua só existe no Advento); nos outros dias usa a foto do sabor
       imgDia: {
