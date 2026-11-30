@@ -43,7 +43,7 @@ window.CONFIG = {
       { id: "castanha", disponivel: true, nome: "Nevadinha de castanha-do-pará", origem: "Amanteigados", descricao: "Bolinha amanteigada de castanha-do-pará tostada, coberta de açúcar duas vezes, como neve.", img: "assets/img/natal/castanha.jpg", emoji: "🌰" },
       { id: "especiarias", disponivel: true, nome: "Biscoito de especiarias", origem: "Especiarias", descricao: "Cravo, canela, noz-moscada e gengibre, em bonequinhos com olhos e botões de glacê.", img: "assets/img/natal/especiarias-2.jpg", emoji: "🎄" },
       { id: "pao-de-mel", disponivel: true, nome: "Pão de mel de cacau, café e cardamomo", origem: "Especiarias", descricao: "Massa de mel macia e escura, com cardamomo moído na hora e uma camada fina de glacê de cacau e café.", img: "assets/img/natal/pao-de-mel.jpg", emoji: "🍯" },
-      { id: "sonho-canela", nome: "Sonho de canela", origem: "Especiarias", descricao: "Leve, rachado e sequinho, com canela, cardamomo e açúcar em pérolas. É o que mais dura da coleção.", img: "assets/img/natal/sonho-canela.jpg", emoji: "✨" },
+      { id: "sonho-canela", disponivel: true, nome: "Sonho de canela", origem: "Especiarias", descricao: "Leve, rachado e sequinho, com canela, cardamomo e açúcar em pérolas. É o que mais dura da coleção.", img: "assets/img/natal/sonho-canela.jpg", emoji: "✨" },
       { id: "xadrez", disponivel: true, nome: "Xadrez de matcha e framboesa", origem: "Amanteigados", descricao: "Quadradinhos de massa de baunilha em verde e rosa, coloridos só com matcha e framboesa.", img: "assets/img/natal/xadrez.jpg", emoji: "🟩" },
       { id: "espiral", disponivel: true, nome: "Espiral de framboesa", origem: "Amanteigados", descricao: "Massa de baunilha enrolada com massa de framboesa, com borda de açúcar cristal.", img: "assets/img/natal/espiral.jpg", emoji: "🌀" },
       { id: "joia-goiabada", disponivel: true, nome: "Joia de goiabada", origem: "Amanteigados", descricao: "Bolinha amanteigada com goiabada cascão assada no centro, firme e brilhante.", img: "assets/img/natal/joia-goiabada.jpg", emoji: "🍬" },
@@ -133,7 +133,7 @@ window.CONFIG = {
 
     // Saquinhos menores
     saquinhos: [
-      { id: "saq-sabor", escolha: true, nome: "Saquinho de um sabor", qtd: "5 biscoitos do mesmo sabor", preco: 26, descricao: "Escolha um dos sabores disponíveis no campo de observações do pedido. É um ótimo mimo para professores, vizinhos e amigo-secreto.", img: "assets/img/natal/saq-sabor-3.jpg", emoji: "🛍️" },
+      { id: "saq-sabor", escolha: true, nome: "Saquinho de um sabor", qtd: "5 biscoitos do mesmo sabor", preco: 26, sabores: ["principal", "castanha", "especiarias"], descricao: "Escolha um dos três sabores abaixo no campo de observações do pedido. É um ótimo mimo para professores, vizinhos e amigo-secreto.", img: "assets/img/natal/saq-sabor-3.jpg", emoji: "🛍️" },
       { id: "saq-trio", nome: "Trio de Natal", qtd: "3 biscoitos", preco: 18, sabores: ["principal", "especiarias", "sonho-canela"], descricao: "Amanteigado da Moça, biscoito de especiarias e sonho de canela, numa bandejinha kraft dentro de saquinho com laço bordô.", img: "assets/img/natal/saq-trio-3.jpg", emoji: "✉️" },
       { id: "saq-arvore", nome: "Biscoito para a árvore", qtd: "1 biscoito com fita", preco: 7, minimo: 10, sabores: ["principal", "especiarias"], descricao: "Uma estrela de Amanteigado da Moça ou um bonequinho de especiarias, em saquinho com fita bordô para pendurar ou marcar o lugar na ceia. Pedido mínimo de 10.", img: "assets/img/natal/saq-arvore-3.jpg", emoji: "🎀" },
     ],

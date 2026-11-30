@@ -96,10 +96,11 @@
   const pedido = new Map(); // id -> qtd
 
   // Um produto fica disponível quando todos os seus sabores estão disponíveis
-  // (no saquinho de escolha livre, basta haver algum sabor disponível)
+  // (no saquinho de escolha, basta haver algum dos sabores dele disponível;
+  //  sem lista de sabores, a escolha vale entre todos os disponíveis)
   const saborOk = (id) => !!sabor(id).disponivel;
   const saboresDe = (p) => (p.id === adv.id ? [...new Set(Object.values(adv.dias).map((d) => d.sabor))] : p.sabores || []);
-  const disponivel = (p) => (p.escolha ? col.sabores.some((s) => s.disponivel) : saboresDe(p).every(saborOk));
+  const disponivel = (p) => (p.escolha ? (p.sabores ? p.sabores.some(saborOk) : col.sabores.some((s) => s.disponivel)) : saboresDe(p).every(saborOk));
   const meAvise = (p) => `<a class="btn btn--sm btn--linha" data-zap="Olá! Quero ser avisado(a) quando abrirem as encomendas de: ${p.nome} 🎄" href="#">Me avise quando abrir</a>`;
   const meAviseLeva = (p) => `<a class="btn btn--sm btn--linha" data-zap="Olá! Quero ser avisado(a) se abrir uma nova leva de: ${p.nome} 🎄" href="#">Me avise da próxima leva</a>`;
   // Situação do produto: ok (encomenda), reserva (sabores em teste, com sinal), esgotado ou breve
@@ -126,7 +127,7 @@
     const ativo = sit === "ok" || sit === "reserva";
     el.classList.add(ativo ? "produto--disponivel" : "produto--breve", `produto--${sit}`);
     // na reserva os sabores em teste não levam "em breve": o aviso da reserva já cobre a troca
-    const chips = (p.escolha ? col.sabores.filter((s) => s.disponivel).map((s) => s.id) : p.sabores || [])
+    const chips = (p.sabores || (p.escolha ? col.sabores.filter((s) => s.disponivel).map((s) => s.id) : []))
       .map((id) => (saborOk(id) || sit === "reserva" ? `<li class="ok">${sabor(id).nome}</li>` : `<li class="breve">${sabor(id).nome} <small>em breve</small></li>`)).join("");
     const acao = {
       ok: () => controles(p, prazoCol.encerrado),
