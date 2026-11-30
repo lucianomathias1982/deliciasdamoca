@@ -73,7 +73,7 @@
   const prazoCol = textoPrazo(col.encomendasAte, "de Natal");
   $$("[data-prazo]").forEach((el) => (el.textContent = prazoCol.texto));
   const adv = col.advento;
-  const prazoAdv = textoPrazo(adv.encomendasAte, "do calendário");
+  const prazoAdv = adv.encomendasAte ? textoPrazo(adv.encomendasAte, "do calendário") : { encerrado: false, texto: "" };
 
   /* ---------- Sabores ---------- */
   const grade = $("#saboresGrade");
@@ -156,12 +156,13 @@
   $("[data-advento-nome]").textContent = adv.nome;
   $("[data-advento-desc]").textContent = adv.descricao;
   $("[data-advento-qtd]").textContent = adv.qtd;
-  $("[data-advento-entrega]").textContent = `Entregue ${adv.entrega}`;
+  if (adv.entrega) $("[data-advento-entrega]").textContent = `Entregue ${adv.entrega}`;
+  else $("[data-advento-entrega]").remove();
   // o amanteigado de laranja é variação do Amanteigado da Moça, não conta como sabor à parte
   const saborBase = (id) => col.sabores.find((s) => s.id === id)?.variacaoDe || id;
   $("[data-advento-sabores]").textContent = `${new Set(Object.values(adv.dias).map((d) => saborBase(d.sabor))).size} sabores ao longo do mês`;
   $("[data-advento-preco]").textContent = col.mostrarPrecos ? brl(adv.preco) : "";
-  $("[data-advento-prazo]").textContent = prazoAdv.texto;
+  $("[data-advento-prazo]").textContent = adv.aviso || prazoAdv.texto;
   const advImg = $("[data-advento-img]");
   advImg.src = adv.img;
   const fotoDia = (d, s) => (adv.imgDia && adv.imgDia[d]) || s.img;
@@ -169,7 +170,7 @@
   const sitAdv = situacao(adv);
   if (sitAdv === "reserva") {
     $("[data-advento-nome]").insertAdjacentHTML("beforebegin", `<span class="advento__tag advento__tag--reserva">Reservas abertas${adv.reserva.leva ? ` · ${adv.reserva.leva}` : ""}</span>`);
-    $("[data-advento-prazo]").textContent = `${adv.reserva.texto} ${prazoAdv.encerrado ? "Reservas encerradas." : prazoAdv.texto.replace("Encomendas", "Reservas") + "."}`;
+    $("[data-advento-prazo]").textContent = `${adv.reserva.texto} ${prazoAdv.encerrado ? "Reservas encerradas." : prazoAdv.texto ? prazoAdv.texto.replace("Encomendas", "Reservas") + "." : ""}`;
     $("#advento .qtd [data-acao=add]").textContent = "Reservar";
     $("#advento .qtd").insertAdjacentHTML("afterend", avisoReserva());
   } else if (sitAdv === "esgotado") {
