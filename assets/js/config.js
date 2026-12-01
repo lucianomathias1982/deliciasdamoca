@@ -46,7 +46,7 @@ window.CONFIG = {
       { id: "especiarias", disponivel: true, nome: "Biscoito de especiarias", origem: "Especiarias", descricao: "Cravo, canela, noz-moscada e gengibre, em bonequinhos com olhos e botões de glacê.", img: "assets/img/natal/especiarias-2.jpg", emoji: "🎄" },
       { id: "pao-de-mel", disponivel: true, nome: "Pão de mel de cacau, café e cardamomo", origem: "Especiarias", descricao: "Massa de mel macia e escura, com cacau e cardamomo moído na hora, pincelada com café antes de assar.", img: "assets/img/natal/pao-de-mel.jpg", emoji: "🍯" },
       { id: "sonho-canela", disponivel: true, nome: "Sonho de canela", origem: "Especiarias", descricao: "Leve, rachado e sequinho, com canela, cardamomo e açúcar em pérolas. É o que mais dura da coleção.", img: "assets/img/natal/sonho-canela.jpg", emoji: "✨" },
-      { id: "espiral-matcha", disponivel: true, nome: "Espiral de matcha", origem: "Amanteigados", descricao: "Massa de baunilha enrolada com massa de matcha, com borda de açúcar cristal. O verde vem só do chá.", img: "assets/img/natal/espiral-matcha.jpg", emoji: "🌀" },
+      { id: "espiral-matcha", disponivel: true, nome: "Espiral de matcha e framboesa", origem: "Amanteigados", descricao: "Massa de matcha enrolada com massa de framboesa, com borda de açúcar cristal. O verde e o rosa vêm só do matcha e da fruta.", img: "assets/img/natal/espiral-matcha.jpg", emoji: "🌀" },
       { id: "xadrez", oculto: true, disponivel: true, nome: "Xadrez de matcha e framboesa", origem: "Amanteigados", descricao: "Quadradinhos de massa de baunilha em verde e rosa, coloridos só com matcha e framboesa.", img: "assets/img/natal/xadrez.jpg", emoji: "🟩" },
       { id: "espiral", esgotado: true, nome: "Espiral de framboesa", origem: "Amanteigados", descricao: "Massa de baunilha enrolada com massa de framboesa, com borda de açúcar cristal.", img: "assets/img/natal/espiral.jpg", emoji: "🌀" },
       { id: "joia-goiabada", disponivel: true, nome: "Joia de goiabada", origem: "Amanteigados", descricao: "Bolinha amanteigada com goiabada cascão assada no centro, firme e brilhante.", img: "assets/img/natal/joia-goiabada.jpg", emoji: "🍬" },
@@ -76,7 +76,7 @@ window.CONFIG = {
       {
         id: "caixa-jardim", nome: "Caixa Vitral", qtd: "12 biscoitos", preco: 89,
         reserva: { texto: "Reserve com sinal de 50% via Pix. Entregas a partir de 1º de dezembro." },
-        descricao: "A caixa mais colorida da coleção, e toda a cor vem do próprio ingrediente: o verde do matcha e do pistache, o vermelho da goiabada, o âmbar do damasco e o dourado do coco. Seis sabores leves e frutados, para quem prefere o Natal delicado.",
+        descricao: "A caixa mais colorida da coleção, e toda a cor vem do próprio ingrediente: o verde do matcha e do pistache, o rosa da framboesa, o vermelho da goiabada, o âmbar do damasco. Seis sabores leves e frutados, para quem prefere o Natal delicado.",
         sabores: ["espiral-matcha", "joia-damasco", "joia-goiabada", "principal", "pistache", "coco"],
         img: "assets/img/natal/caixa-vitral.jpg", emoji: "🎁",
       },
