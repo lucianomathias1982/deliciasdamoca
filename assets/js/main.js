@@ -156,7 +156,34 @@
     imagemOuEmoji($("img", el), p.emoji);
     return el;
   }
-  col.caixas.forEach((p) => $("#caixasGrade").appendChild(cartao(p)));
+  col.caixas.filter((p) => !p.vitrine).forEach((p) => $("#caixasGrade").appendChild(cartao(p)));
+
+  /* ---------- Caixa em destaque (vitrine) ---------- */
+  const vit = col.caixas.find((p) => p.vitrine);
+  if (vit) {
+    const sec = $("#noite-feliz");
+    sec.hidden = false;
+    const sit = situacao(vit);
+    const ativo = sit === "ok" || sit === "reserva";
+    const acao = { ok: () => controles(vit, prazoCol.encerrado), reserva: () => blocoReserva(vit) + controles(vit, prazoCol.encerrado, "Reservar") + avisoReserva(), esgotado: () => meAviseLeva(vit), breve: () => meAvise(vit) }[sit]();
+    const lista = [vit.qtd + " · " + vit.sabores.length + " sabores", ...(vit.vitrineLista || [])];
+    $("[data-vitrine-txt]", sec).innerHTML = `
+      <span class="vitrine__tag ${ativo ? "" : "vitrine__tag--breve"}">${ROTULO[sit]}</span>
+      <p class="kicker">${vit.destaque || "Em destaque"}</p>
+      <h2>${vit.nome}</h2>
+      <p>${vit.descricao}</p>
+      <ul class="vitrine__lista">${lista.map((t) => `<li>${t}</li>`).join("")}</ul>
+      ${col.mostrarPrecos && vit.preco ? `<p class="vitrine__preco">${brl(vit.preco)}</p>` : ""}
+      <p class="vitrine__prazo">${prazoCol.texto}</p>
+      ${acao}`;
+    const img = $("[data-vitrine-img]", sec);
+    img.src = vit.img; img.alt = vit.nome;
+    imagemOuEmoji(img, vit.emoji);
+    $("[data-vitrine-sabores]", sec).innerHTML = vit.sabores.map((id) => {
+      const s = sabor(id);
+      return `<li class="${saborOk(id) ? "" : "breve"}"><span class="vitrine__mini"><img src="${s.img}" alt="" loading="lazy" width="80" height="80"></span><span>${s.nome}${saborOk(id) ? "" : " <small>em teste</small>"}</span></li>`;
+    }).join("");
+  }
   col.saquinhos.forEach((p) => $("#saquinhosGrade").appendChild(cartao(p)));
 
   /* ---------- Calendário do Advento ---------- */

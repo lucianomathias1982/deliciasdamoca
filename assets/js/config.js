@@ -88,14 +88,17 @@ window.CONFIG = {
         reserva: { texto: "Reserve com sinal de 50% via Pix. Entregas a partir de 1º de dezembro." },
         descricao: "A caixa mais colorida da coleção, e toda a cor vem do próprio ingrediente: o verde do matcha e do pistache, o rosa da framboesa, o vermelho da goiabada, o âmbar do damasco. Seis sabores leves e frutados, para quem prefere o Natal delicado.",
         sabores: ["espiral-matcha", "joia-damasco", "joia-goiabada", "principal", "pistache", "coco"],
-        img: "assets/img/natal/caixa-vitral.jpg", emoji: "🎁",
+        img: "assets/img/natal/caixa-vitral-2.jpg", emoji: "🎁",
       },
       {
         id: "caixa-noite", nome: "Caixa Noite Feliz", qtd: "24 biscoitos", preco: 189, destaque: "A mais completa",
+        // vitrine: true → sai da grade e ganha uma seção própria, logo depois das caixas
+        vitrine: true,
+        vitrineLista: ["Dois de cada, embalados um a um", "Caixa kraft com fita bordô, cordão dourado e tag", "Um sachê para conservar a crocância"],
         reserva: { texto: "Reserve com sinal de 50% via Pix. Confirmamos a data de entrega pelo WhatsApp." },
         descricao: "Dois de cada um dos 12 sabores da coleção, incluindo o ninho de pecan e o botão de avelã.",
         sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "espiral-matcha", "joia-damasco", "pistache", "coco", "craquelado", "ninho-pecan", "botao-avela-tostada"],
-        img: "assets/img/natal/caixa-noite-2.jpg", emoji: "🎄",
+        img: "assets/img/natal/caixa-noite-3.jpg", emoji: "🎄",
       },
     ],
 

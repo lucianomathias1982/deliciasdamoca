@@ -579,3 +579,45 @@ summary { font-family: var(--f-titulo); font-weight: 600; font-size: 1.1rem; let
 .advento .reserva__aviso { color: #d9bfbb; max-width: 440px; }
 .advento__tag--reserva { background: var(--ouro-claro); color: var(--bordo-esc); border-color: var(--ouro-claro); }
 .sacola__sinal { display: block; margin-top: 4px; font-family: var(--f-texto); font-weight: 400; font-size: .82rem; color: var(--texto-suave); }
+
+/* ---------- Noite Feliz em destaque (vitrine) ---------- */
+.vitrine { position: relative; background: var(--verde-esc); color: var(--papel); overflow: hidden; }
+.vitrine::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(217,192,142,.05) 0 1px, transparent 1px 64px);
+}
+.vitrine__in { position: relative; display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(28px, 6vw, 72px); align-items: center; }
+.vitrine h2 { color: var(--papel); }
+.vitrine .kicker { color: var(--ouro-claro); }
+.vitrine__txt > p { color: #d8e2da; }
+.vitrine__tag {
+  display: inline-block; margin-bottom: 14px; background: var(--ouro-claro); color: var(--verde-esc);
+  font-family: var(--f-deco); letter-spacing: .2em; text-transform: uppercase; font-size: .66rem; padding: 6px 12px;
+}
+.vitrine__tag--breve { background: transparent; color: var(--ouro-claro); border: 1px solid var(--ouro-claro); }
+.vitrine__lista { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 8px; }
+.vitrine__lista li { padding-left: 1.6em; position: relative; color: #e6ede7; }
+.vitrine__lista li::before { content: "◆"; position: absolute; left: 0; color: var(--ouro-claro); font-size: .8em; top: .2em; }
+.vitrine__preco { font-family: var(--f-titulo); font-size: 2.3rem; font-weight: 700; color: var(--ouro-claro); line-height: 1; margin-bottom: 6px; }
+.vitrine__prazo { font-family: var(--f-deco); letter-spacing: .14em; color: var(--ouro-claro); font-size: .9rem; margin-bottom: 22px; }
+.vitrine .reserva__leva { color: var(--ouro-claro); }
+.vitrine .reserva__texto { color: #e6ede7; }
+.vitrine .reserva__aviso { color: #b9c9bd; }
+.vitrine .qtd { justify-content: flex-start; }
+.vitrine .qtd button:not(.btn) { border-color: var(--ouro-claro); color: var(--papel); }
+.vitrine .qtd button:not(.btn):hover { background: rgba(255,255,255,.08); }
+.vitrine .btn--linha { border-color: var(--ouro-claro); color: var(--papel); }
+.vitrine__img { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 160px 160px 6px 6px; border: 1px solid var(--ouro); outline: 1px solid rgba(217,192,142,.45); outline-offset: 7px; box-shadow: var(--sombra); }
+.vitrine__img img, .vitrine__img .ph { width: 100%; height: 100%; object-fit: cover; }
+.vitrine__sabores { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 14px; }
+.vitrine__sabores li { display: flex; align-items: center; gap: 10px; font-size: .82rem; line-height: 1.25; color: #e6ede7; }
+.vitrine__sabores li.breve { opacity: .75; }
+.vitrine__sabores small { display: block; color: var(--ouro-claro); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; }
+.vitrine__mini { flex: none; width: 40px; height: 40px; border-radius: 50%; overflow: hidden; border: 1px solid var(--ouro); }
+.vitrine__mini img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 860px) { .vitrine__in { grid-template-columns: 1fr; } .vitrine__sabores { grid-template-columns: repeat(2, 1fr); } }
+.vitrine__mini img { transform: scale(1.9); }
+.vitrine .btn--terracota { background: var(--ouro-claro); border-color: var(--ouro-claro); color: var(--verde-esc); }
+.vitrine .btn--terracota:hover { background: var(--papel); border-color: var(--papel); }
+.contato__in > div { min-width: 0; }
+@media (max-width: 480px) { .contato__btns .btn { max-width: 100%; letter-spacing: .08em; overflow-wrap: anywhere; white-space: normal; } }
