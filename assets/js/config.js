@@ -37,17 +37,21 @@ window.CONFIG = {
 
     // Os sabores da linha (ficha de teste de Natal 2026)
     // disponivel: true → mostra a tag "Disponível para encomendas" e o sabor aparece primeiro
+    // esgotado: true → mostra a tag "Esgotado" e o sabor vai para o fim da lista
+    // oculto: true → não aparece na lista de sabores (fica só para o roteiro do Advento 2026)
     sabores: [
       { id: "principal", disponivel: true, nome: "Amanteigado da Moça", origem: "O biscoito da casa", descricao: "Massa amanteigada de baunilha e amêndoa que desmancha na boca, coberta de açúcar de baunilha. Feito em estrela, árvore, sino, anjo, coração e outros formatos.", img: "assets/img/natal/principal.jpg", emoji: "⭐" },
       { id: "laranja", variacaoDe: "principal", disponivel: true, nome: "Amanteigado de laranja", origem: "Só no Advento", descricao: "A massa da casa com raspas de laranja, em meia-lua. Aparece no dia 8, festa da Imaculada Conceição.", img: "assets/img/natal/laranja.jpg", emoji: "🌙" },
       { id: "castanha", disponivel: true, nome: "Nevadinha de castanha-do-pará", origem: "Amanteigados", descricao: "Bolinha amanteigada de castanha-do-pará tostada, coberta de açúcar duas vezes, como neve.", img: "assets/img/natal/castanha.jpg", emoji: "🌰" },
       { id: "especiarias", disponivel: true, nome: "Biscoito de especiarias", origem: "Especiarias", descricao: "Cravo, canela, noz-moscada e gengibre, em bonequinhos com olhos e botões de glacê.", img: "assets/img/natal/especiarias-2.jpg", emoji: "🎄" },
-      { id: "pao-de-mel", disponivel: true, nome: "Pão de mel de cacau, café e cardamomo", origem: "Especiarias", descricao: "Massa de mel macia e escura, com cardamomo moído na hora e uma camada fina de glacê de cacau e café.", img: "assets/img/natal/pao-de-mel.jpg", emoji: "🍯" },
+      { id: "pao-de-mel", disponivel: true, nome: "Pão de mel de cacau, café e cardamomo", origem: "Especiarias", descricao: "Massa de mel macia e escura, com cacau e cardamomo moído na hora, pincelada com café antes de assar.", img: "assets/img/natal/pao-de-mel.jpg", emoji: "🍯" },
       { id: "sonho-canela", disponivel: true, nome: "Sonho de canela", origem: "Especiarias", descricao: "Leve, rachado e sequinho, com canela, cardamomo e açúcar em pérolas. É o que mais dura da coleção.", img: "assets/img/natal/sonho-canela.jpg", emoji: "✨" },
-      { id: "xadrez", disponivel: true, nome: "Xadrez de matcha e framboesa", origem: "Amanteigados", descricao: "Quadradinhos de massa de baunilha em verde e rosa, coloridos só com matcha e framboesa.", img: "assets/img/natal/xadrez.jpg", emoji: "🟩" },
-      { id: "espiral", disponivel: true, nome: "Espiral de framboesa", origem: "Amanteigados", descricao: "Massa de baunilha enrolada com massa de framboesa, com borda de açúcar cristal.", img: "assets/img/natal/espiral.jpg", emoji: "🌀" },
+      { id: "espiral-matcha", disponivel: true, nome: "Espiral de matcha", origem: "Amanteigados", descricao: "Massa de baunilha enrolada com massa de matcha, com borda de açúcar cristal. O verde vem só do chá.", img: "assets/img/natal/espiral-matcha.jpg", emoji: "🌀" },
+      { id: "xadrez", oculto: true, disponivel: true, nome: "Xadrez de matcha e framboesa", origem: "Amanteigados", descricao: "Quadradinhos de massa de baunilha em verde e rosa, coloridos só com matcha e framboesa.", img: "assets/img/natal/xadrez.jpg", emoji: "🟩" },
+      { id: "espiral", esgotado: true, nome: "Espiral de framboesa", origem: "Amanteigados", descricao: "Massa de baunilha enrolada com massa de framboesa, com borda de açúcar cristal.", img: "assets/img/natal/espiral.jpg", emoji: "🌀" },
       { id: "joia-goiabada", disponivel: true, nome: "Joia de goiabada", origem: "Amanteigados", descricao: "Bolinha amanteigada com goiabada cascão assada no centro, firme e brilhante.", img: "assets/img/natal/joia-goiabada.jpg", emoji: "🍬" },
-      { id: "janelinha", disponivel: true, nome: "Janelinha de damasco", origem: "Amanteigados", descricao: "Sanduíche amanteigado com uma janela recortada e recheio de geleia de damasco.", img: "assets/img/natal/janelinha-2.jpg", emoji: "⭐" },
+      { id: "joia-damasco", disponivel: true, nome: "Joia de damasco", origem: "Amanteigados", descricao: "Bolinha amanteigada com geleia de damasco apurada no fogo e assada no centro, firme e cor de âmbar.", img: "assets/img/natal/joia-damasco.jpg", emoji: "🍑" },
+      { id: "janelinha", oculto: true, disponivel: true, nome: "Janelinha de damasco", origem: "Amanteigados", descricao: "Sanduíche amanteigado com uma janela recortada e recheio de geleia de damasco.", img: "assets/img/natal/janelinha-2.jpg", emoji: "⭐" },
       { id: "pistache", disponivel: true, nome: "Guirlanda de pistache", origem: "Amanteigados", descricao: "Guirlanda feita no bico de confeitar, com pasta de pistache, pistache picado e um laço de cranberry.", img: "assets/img/natal/pistache.jpg", emoji: "💚" },
       { id: "coco", disponivel: true, nome: "Coroa de coco", origem: "Amanteigados", descricao: "Amanteigado de coco tostado e amêndoa, com borda de coco que doura no forno, como uma coroa de luz.", img: "assets/img/natal/coco.jpg", emoji: "🥥" },
       { id: "craquelado", disponivel: true, nome: "Craquelado de chocolate com Nutella", origem: "Chocolate", descricao: "Chocolate rachado no açúcar de confeiteiro, com Nutella no centro.", img: "assets/img/natal/craquelado.jpg", emoji: "🍫" },
@@ -72,15 +76,15 @@ window.CONFIG = {
       {
         id: "caixa-jardim", nome: "Caixa Vitral", qtd: "12 biscoitos", preco: 89,
         reserva: { texto: "Reserve com sinal de 50% via Pix. Entregas a partir de 1º de dezembro." },
-        descricao: "A caixa mais colorida da coleção, e toda a cor vem do próprio ingrediente: o verde do matcha e do pistache, o rosa da framboesa, o vermelho da goiabada, o âmbar do damasco. Seis sabores leves e frutados, para quem prefere o Natal delicado.",
-        sabores: ["xadrez", "janelinha", "joia-goiabada", "principal", "pistache", "coco"],
+        descricao: "A caixa mais colorida da coleção, e toda a cor vem do próprio ingrediente: o verde do matcha e do pistache, o vermelho da goiabada, o âmbar do damasco e o dourado do coco. Seis sabores leves e frutados, para quem prefere o Natal delicado.",
+        sabores: ["espiral-matcha", "joia-damasco", "joia-goiabada", "principal", "pistache", "coco"],
         img: "assets/img/natal/caixa-vitral.jpg", emoji: "🎁",
       },
       {
         id: "caixa-noite", nome: "Caixa Noite Feliz", qtd: "24 biscoitos", preco: 189, destaque: "A mais completa",
         reserva: { texto: "Reserve com sinal de 50% via Pix. Entregas a partir de 1º de dezembro." },
         descricao: "Dois de cada um dos 12 sabores, incluindo o botão de chocolate e avelã.",
-        sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "xadrez", "janelinha", "pistache", "coco", "craquelado", "doce-de-leite", "botao-avela"],
+        sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "espiral-matcha", "joia-damasco", "pistache", "coco", "craquelado", "doce-de-leite", "botao-avela"],
         img: "assets/img/natal/caixa-noite-2.jpg", emoji: "🎄",
       },
     ],
@@ -93,6 +97,9 @@ window.CONFIG = {
       // encomendasAte: "AAAA-MM-DD" e entrega: "texto" são opcionais (sem eles, não aparecem)
       // aviso: frase curta no lugar do prazo, ex.: quantos calendários restam. Ao acabar, use  esgotado: true
       aviso: "Último calendário disponível",
+      // pronto: true → os calendários já estão montados, então a disponibilidade não depende
+      // mais dos sabores do roteiro (alguns saíram da linha depois da montagem)
+      pronto: true,
       img: "assets/img/natal/principal.jpg", emoji: "📅",
       // foto específica do dia (a meia-lua só existe no Advento); nos outros dias usa a foto do sabor
       imgDia: {

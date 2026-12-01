@@ -77,11 +77,16 @@
 
   /* ---------- Sabores ---------- */
   const grade = $("#saboresGrade");
-  [...col.sabores].sort((a, b) => (b.disponivel ? 1 : 0) - (a.disponivel ? 1 : 0)).forEach((s) => {
+  // ordem: disponíveis, depois "em breve", depois esgotados; os ocultos ficam só no roteiro do Advento
+  const peso = (s) => (s.esgotado ? 0 : s.disponivel ? 2 : 1);
+  col.sabores.filter((s) => !s.oculto).sort((a, b) => peso(b) - peso(a)).forEach((s) => {
     const el = document.createElement("article");
-    el.className = "sabor moldura " + (s.disponivel ? "sabor--disponivel" : "sabor--breve");
+    const ok = s.disponivel && !s.esgotado;
+    el.className = "sabor moldura " + (ok ? "sabor--disponivel" : "sabor--breve");
+    const tag = ok ? '<span class="sabor__tag">Disponível para encomendas</span>'
+      : `<span class="sabor__tag sabor__tag--breve">${s.esgotado ? "Esgotado" : "Em breve"}</span>`;
     el.innerHTML = `
-      ${s.disponivel ? '<span class="sabor__tag">Disponível para encomendas</span>' : '<span class="sabor__tag sabor__tag--breve">Em breve</span>'}
+      ${tag}
       <div class="sabor__img"><img src="${s.img}" alt="${s.nome}" loading="lazy" width="300" height="300"></div>
       <p class="sabor__origem">${s.origem}</p>
       <h3>${s.nome}</h3>
@@ -98,9 +103,9 @@
   // Um produto fica disponível quando todos os seus sabores estão disponíveis
   // (no saquinho de escolha, basta haver algum dos sabores dele disponível;
   //  sem lista de sabores, a escolha vale entre todos os disponíveis)
-  const saborOk = (id) => !!sabor(id).disponivel;
+  const saborOk = (id) => !!sabor(id).disponivel && !sabor(id).esgotado;
   const saboresDe = (p) => (p.id === adv.id ? [...new Set(Object.values(adv.dias).map((d) => d.sabor))] : p.sabores || []);
-  const disponivel = (p) => (p.escolha ? (p.sabores ? p.sabores.some(saborOk) : col.sabores.some((s) => s.disponivel)) : saboresDe(p).every(saborOk));
+  const disponivel = (p) => (p.pronto ? true : p.escolha ? (p.sabores ? p.sabores.some(saborOk) : col.sabores.some((s) => saborOk(s.id))) : saboresDe(p).every(saborOk));
   const meAvise = (p) => `<a class="btn btn--sm btn--linha" data-zap="Olá! Quero ser avisado(a) quando abrirem as encomendas de: ${p.nome} 🎄" href="#">Me avise quando abrir</a>`;
   const meAviseLeva = (p) => `<a class="btn btn--sm btn--linha" data-zap="Olá! Quero ser avisado(a) se abrir uma nova leva de: ${p.nome} 🎄" href="#">Me avise da próxima leva</a>`;
   // Situação do produto: ok (encomenda), reserva (sabores em teste, com sinal), esgotado ou breve
@@ -127,7 +132,7 @@
     const ativo = sit === "ok" || sit === "reserva";
     el.classList.add(ativo ? "produto--disponivel" : "produto--breve", `produto--${sit}`);
     // na reserva os sabores em teste não levam "em breve": o aviso da reserva já cobre a troca
-    const chips = (p.sabores || (p.escolha ? col.sabores.filter((s) => s.disponivel).map((s) => s.id) : []))
+    const chips = (p.sabores || (p.escolha ? col.sabores.filter((s) => !s.oculto && saborOk(s.id)).map((s) => s.id) : []))
       .map((id) => (saborOk(id) || sit === "reserva" ? `<li class="ok">${sabor(id).nome}</li>` : `<li class="breve">${sabor(id).nome} <small>em breve</small></li>`)).join("");
     const acao = {
       ok: () => controles(p, prazoCol.encerrado),
