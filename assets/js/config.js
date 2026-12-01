@@ -98,7 +98,7 @@ window.CONFIG = {
         reserva: { texto: "Reserve com sinal de 50% via Pix. Confirmamos a data de entrega pelo WhatsApp." },
         descricao: "Dois de cada um dos 12 sabores da coleção, incluindo o ninho de pecan e o botão de avelã.",
         sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "espiral-matcha", "joia-damasco", "pistache", "coco", "craquelado", "ninho-pecan", "botao-avela-tostada"],
-        img: "assets/img/natal/caixa-noite-3.jpg", emoji: "🎄",
+        img: "assets/img/natal/caixa-noite-3.jpg?v=2", emoji: "🎄",
       },
     ],
 
