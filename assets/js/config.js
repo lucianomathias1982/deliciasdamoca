@@ -74,14 +74,14 @@ window.CONFIG = {
         id: "caixa-pastorinhos", nome: "Caixa Pastorinhos", qtd: "12 biscoitos", preco: 79, destaque: "Para as crianças",
         descricao: "Três de cada: craquelado de chocolate com Nutella, sonho de canela, bonequinho de especiarias com rostinho de glacê e Amanteigado da Moça em estrela, árvore e sino. Contém avelã.",
         sabores: ["craquelado", "sonho-canela", "especiarias", "principal"],
-        img: "assets/img/natal/caixa-pastorinhos.jpg", emoji: "🐑",
+        img: "assets/img/natal/caixa-pastorinhos-2.jpg", emoji: "🐑",
       },
       {
         id: "caixa-sotaque", nome: "Caixa Sotaque Brasileiro", qtd: "12 biscoitos", preco: 84,
         reserva: { texto: "Reserve com sinal de 50% via Pix. Confirmamos a data de entrega pelo WhatsApp." },
         descricao: "Três de cada: nevadinha de castanha-do-pará, joia de goiabada, coroa de coco e ninho de pecan com doce de leite. Os clássicos de Natal com o sotaque da casa.",
         sabores: ["castanha", "joia-goiabada", "coco", "ninho-pecan"],
-        img: "assets/img/natal/caixa-sotaque.jpg", emoji: "🇧🇷",
+        img: "assets/img/natal/caixa-sotaque.jpg?v=2", emoji: "🇧🇷",
       },
       {
         id: "caixa-jardim", nome: "Caixa Vitral", qtd: "12 biscoitos", preco: 89,
