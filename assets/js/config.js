@@ -55,8 +55,8 @@ window.CONFIG = {
       { id: "pistache", disponivel: true, nome: "Guirlanda de pistache", origem: "Amanteigados", descricao: "Guirlanda feita no bico de confeitar, com pasta de pistache, pistache picado e um laço de cranberry.", img: "assets/img/natal/pistache.jpg", emoji: "💚" },
       { id: "coco", disponivel: true, nome: "Coroa de coco", origem: "Amanteigados", descricao: "Amanteigado de coco tostado e amêndoa, com borda de coco que doura no forno, como uma coroa de luz.", img: "assets/img/natal/coco.jpg", emoji: "🥥" },
       { id: "craquelado", disponivel: true, nome: "Craquelado de chocolate com Nutella", origem: "Chocolate", descricao: "Chocolate rachado no açúcar de confeiteiro, com Nutella no centro.", img: "assets/img/natal/craquelado.jpg", emoji: "🍫" },
-      { id: "doce-de-leite", disponivel: true, nome: "Cookie de chocolate e doce de leite", origem: "Chocolate", descricao: "Cookie de chocolate recheado de doce de leite, com uma pitada de flor de sal.", img: "assets/img/natal/doce-de-leite.jpg", emoji: "🍮" },
-      { id: "botao-avela", disponivel: true, nome: "Botão de chocolate e avelã", origem: "Chocolate", descricao: "Chocolate com uma avelã caramelizada presa no centro e flor de sal. Só vem na Caixa Noite Feliz e no Calendário do Advento.", img: "assets/img/natal/botao-avela.jpg", emoji: "🌰" },
+      { id: "doce-de-leite", oculto: true, disponivel: true, nome: "Cookie de chocolate e doce de leite", origem: "Chocolate", descricao: "Cookie de chocolate recheado de doce de leite, com uma pitada de flor de sal.", img: "assets/img/natal/doce-de-leite.jpg", emoji: "🍮" },
+      { id: "botao-avela", oculto: true, disponivel: true, nome: "Botão de chocolate e avelã", origem: "Chocolate", descricao: "Chocolate com uma avelã caramelizada presa no centro e flor de sal. Só vem na Caixa Noite Feliz e no Calendário do Advento.", img: "assets/img/natal/botao-avela.jpg", emoji: "🌰" },
     ],
 
     // Caixas de Natal (ficam "Disponível" só quando todos os sabores da caixa estão disponíveis)
@@ -69,9 +69,15 @@ window.CONFIG = {
       },
       {
         id: "caixa-pastorinhos", nome: "Caixa Pastorinhos", qtd: "12 biscoitos", preco: 79, destaque: "Para as crianças",
-        descricao: "Três de cada: craquelado de chocolate com Nutella, cookie de chocolate e doce de leite, bonequinho de especiarias com rostinho de glacê e Amanteigado da Moça em estrela, árvore e sino. Contém avelã.",
-        sabores: ["craquelado", "doce-de-leite", "especiarias", "principal"],
+        descricao: "Três de cada: craquelado de chocolate com Nutella, sonho de canela, bonequinho de especiarias com rostinho de glacê e Amanteigado da Moça em estrela, árvore e sino. Contém avelã.",
+        sabores: ["craquelado", "sonho-canela", "especiarias", "principal"],
         img: "assets/img/natal/caixa-pastorinhos.jpg", emoji: "🐑",
+      },
+      {
+        id: "caixa-sotaque", nome: "Caixa Sotaque Brasileiro", qtd: "12 biscoitos", preco: 84,
+        descricao: "Quatro de cada: nevadinha de castanha-do-pará, joia de goiabada e coroa de coco. Os clássicos de Natal com o sotaque da casa.",
+        sabores: ["castanha", "joia-goiabada", "coco"],
+        img: "assets/img/natal/caixa-sotaque.jpg", emoji: "🇧🇷",
       },
       {
         id: "caixa-jardim", nome: "Caixa Vitral", qtd: "12 biscoitos", preco: 89,
@@ -83,8 +89,8 @@ window.CONFIG = {
       {
         id: "caixa-noite", nome: "Caixa Noite Feliz", qtd: "24 biscoitos", preco: 189, destaque: "A mais completa",
         reserva: { texto: "Reserve com sinal de 50% via Pix. Entregas a partir de 1º de dezembro." },
-        descricao: "Dois de cada um dos 12 sabores, incluindo o botão de chocolate e avelã.",
-        sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "espiral-matcha", "joia-damasco", "pistache", "coco", "craquelado", "doce-de-leite", "botao-avela"],
+        descricao: "Dois de cada um dos 11 sabores da coleção e mais dois Amanteigados da Moça, o biscoito da casa.",
+        sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "espiral-matcha", "joia-goiabada", "joia-damasco", "pistache", "coco", "craquelado"],
         img: "assets/img/natal/caixa-noite-2.jpg", emoji: "🎄",
       },
     ],
