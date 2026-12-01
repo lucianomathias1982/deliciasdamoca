@@ -54,6 +54,9 @@ window.CONFIG = {
       { id: "janelinha", oculto: true, disponivel: true, nome: "Janelinha de damasco", origem: "Amanteigados", descricao: "Sanduíche amanteigado com uma janela recortada e recheio de geleia de damasco.", img: "assets/img/natal/janelinha-2.jpg", emoji: "⭐" },
       { id: "pistache", disponivel: true, nome: "Guirlanda de pistache", origem: "Amanteigados", descricao: "Guirlanda feita no bico de confeitar, com pasta de pistache, pistache picado e um laço de cranberry.", img: "assets/img/natal/pistache.jpg", emoji: "💚" },
       { id: "coco", disponivel: true, nome: "Coroa de coco", origem: "Amanteigados", descricao: "Amanteigado de coco tostado e amêndoa, com borda de coco que doura no forno, como uma coroa de luz.", img: "assets/img/natal/coco.jpg", emoji: "🥥" },
+      // Sabores novos em teste: troque para  disponivel: true  quando a receita for aprovada
+      { id: "ninho-pecan", disponivel: false, nome: "Ninho de pecan e doce de leite", origem: "Amanteigados", descricao: "Massa amanteigada de pecan e açúcar mascavo, com crosta de pecan picada, o centro cheio de doce de leite e flor de sal.", img: "assets/img/natal/ninho-pecan.jpg", emoji: "🥧" },
+      { id: "botao-avela-tostada", disponivel: false, nome: "Botão de avelã", origem: "Amanteigados", descricao: "A massa da casa feita com farinha de avelã, com uma avelã caramelizada no centro e flor de sal.", img: "assets/img/natal/botao-avela-sem-chocolate.jpg", emoji: "🌰" },
       { id: "craquelado", disponivel: true, nome: "Craquelado de chocolate com Nutella", origem: "Chocolate", descricao: "Chocolate rachado no açúcar de confeiteiro, com Nutella no centro.", img: "assets/img/natal/craquelado.jpg", emoji: "🍫" },
       { id: "doce-de-leite", oculto: true, disponivel: true, nome: "Cookie de chocolate e doce de leite", origem: "Chocolate", descricao: "Cookie de chocolate recheado de doce de leite, com uma pitada de flor de sal.", img: "assets/img/natal/doce-de-leite.jpg", emoji: "🍮" },
       { id: "botao-avela", oculto: true, disponivel: true, nome: "Botão de chocolate e avelã", origem: "Chocolate", descricao: "Chocolate com uma avelã caramelizada presa no centro e flor de sal. Só vem na Caixa Noite Feliz e no Calendário do Advento.", img: "assets/img/natal/botao-avela.jpg", emoji: "🌰" },
@@ -75,8 +78,9 @@ window.CONFIG = {
       },
       {
         id: "caixa-sotaque", nome: "Caixa Sotaque Brasileiro", qtd: "12 biscoitos", preco: 84,
-        descricao: "Quatro de cada: nevadinha de castanha-do-pará, joia de goiabada e coroa de coco. Os clássicos de Natal com o sotaque da casa.",
-        sabores: ["castanha", "joia-goiabada", "coco"],
+        reserva: { texto: "Reserve com sinal de 50% via Pix. Confirmamos a data de entrega pelo WhatsApp." },
+        descricao: "Três de cada: nevadinha de castanha-do-pará, joia de goiabada, coroa de coco e ninho de pecan com doce de leite. Os clássicos de Natal com o sotaque da casa.",
+        sabores: ["castanha", "joia-goiabada", "coco", "ninho-pecan"],
         img: "assets/img/natal/caixa-sotaque.jpg", emoji: "🇧🇷",
       },
       {
@@ -88,9 +92,9 @@ window.CONFIG = {
       },
       {
         id: "caixa-noite", nome: "Caixa Noite Feliz", qtd: "24 biscoitos", preco: 189, destaque: "A mais completa",
-        reserva: { texto: "Reserve com sinal de 50% via Pix. Entregas a partir de 1º de dezembro." },
-        descricao: "Dois de cada um dos 11 sabores da coleção e mais dois Amanteigados da Moça, o biscoito da casa.",
-        sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "espiral-matcha", "joia-goiabada", "joia-damasco", "pistache", "coco", "craquelado"],
+        reserva: { texto: "Reserve com sinal de 50% via Pix. Confirmamos a data de entrega pelo WhatsApp." },
+        descricao: "Dois de cada um dos 12 sabores da coleção, incluindo o ninho de pecan e o botão de avelã.",
+        sabores: ["principal", "castanha", "especiarias", "pao-de-mel", "sonho-canela", "espiral-matcha", "joia-damasco", "pistache", "coco", "craquelado", "ninho-pecan", "botao-avela-tostada"],
         img: "assets/img/natal/caixa-noite-2.jpg", emoji: "🎄",
       },
     ],
