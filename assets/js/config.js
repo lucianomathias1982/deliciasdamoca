@@ -109,10 +109,10 @@ window.CONFIG = {
       descricao: "Um biscoito por dia, de 1º a 24 de dezembro, com um roteiro católico para viver o Advento em família: cada dia traz um tema, uma reflexão, uma ação e o biscoito que abre a janela do dia. São Nicolau no dia 6, a Imaculada Conceição no dia 8, Santa Luzia no dia 13 e as Antífonas do Ó de 17 a 23. A meia-lua, a lua aos pés de Maria, só aparece no dia 8.",
       // encomendasAte: "AAAA-MM-DD" e entrega: "texto" são opcionais (sem eles, não aparecem)
       // aviso: frase curta no lugar do prazo, ex.: quantos calendários restam. Ao acabar, use  esgotado: true
-      aviso: "Último calendário disponível",
       // pronto: true → os calendários já estão montados, então a disponibilidade não depende
       // mais dos sabores do roteiro (alguns saíram da linha depois da montagem)
       pronto: true,
+      esgotado: true,
       img: "assets/img/natal/principal.jpg", emoji: "📅",
       // foto específica do dia (a meia-lua só existe no Advento); nos outros dias usa a foto do sabor
       imgDia: {
