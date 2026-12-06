@@ -620,4 +620,11 @@ summary { font-family: var(--f-titulo); font-weight: 600; font-size: 1.1rem; let
 .vitrine .btn--terracota { background: var(--ouro-claro); border-color: var(--ouro-claro); color: var(--verde-esc); }
 .vitrine .btn--terracota:hover { background: var(--papel); border-color: var(--papel); }
 .contato__in > div { min-width: 0; }
+
+/* Logo do Instagram acima do botão (contato) */
+.contato__btns { align-items: flex-end; }
+.contato__insta { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.contato__insta-logo { display: inline-flex; color: var(--ouro-claro); transition: color .2s ease, transform .2s ease; }
+.contato__insta-logo svg { width: 42px; height: 42px; }
+.contato__insta-logo:hover { color: var(--papel); transform: translateY(-2px); }
 @media (max-width: 480px) { .contato__btns .btn { max-width: 100%; letter-spacing: .08em; overflow-wrap: anywhere; white-space: normal; } }

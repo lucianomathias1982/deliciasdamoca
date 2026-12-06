@@ -26,11 +26,12 @@
   $$("[data-cidade]").forEach((el) => (el.textContent = C.cidade));
   $$("[data-ano]").forEach((el) => (el.textContent = hoje.getFullYear()));
   if (C.instagram) {
-    // data-insta="botao" mantém o próprio texto; os demais mostram o @
+    // data-insta="botao" e "logo" mantêm o próprio conteúdo; os demais mostram o @
+    $$("[data-insta-grupo]").forEach((g) => (g.hidden = false));
     $$("[data-insta]").forEach((a) => {
       a.hidden = false;
       a.href = `https://www.instagram.com/${C.instagram}/`;
-      if (a.dataset.insta !== "botao") a.textContent = `@${C.instagram} no Instagram`;
+      if (!a.dataset.insta) a.textContent = `@${C.instagram} no Instagram`;
       a.target = "_blank";
       a.rel = "noopener";
     });
